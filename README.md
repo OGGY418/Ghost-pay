@@ -1,4 +1,4 @@
-## Ghostpay: Decentralized Private Payroll on Arcium
+## Ghostpay: Decentralised Private Payroll on Arcium
 Ghostpay is a privacy-first payroll management system built on the Solana blockchain and powered by the Arcium encrypted network. It solves the critical issue of financial transparency on public ledgers, allowing organizations to manage salaries and distributions without exposing sensitive compensation data to the public.
 
 ## Project Overview
