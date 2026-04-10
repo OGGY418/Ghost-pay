@@ -19,3 +19,5 @@ The project consists of two core components:
 Solana Program (MXE): Acts as the public gateway and vault, handling token deposits and queuing computation requests.
 
 Arcium Circuits: Rust-based confidential instructions (Confidential-IX) that define the private logic for balance updates and transfers.
+
+***Built in rust & typescript***
